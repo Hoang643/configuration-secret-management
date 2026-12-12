@@ -4,7 +4,7 @@
 
 | Hạng mục | Nội dung |
 |---|---|
-| Môn học | Cloud Computing đợt 2 – HK1 2026–2027 |
+| Môn học | Cloud Computing đợt 1 – HK1 2026–2027 |
 | Đề tài | Configuration and Secret Management Following the 12-Factor with Parameter Store (DevOps & IaC) |
 | GVHD | Huỳnh Xuân Phụng |
 | Sinh viên | Đàm Đức Hoàng – 24110215 |
