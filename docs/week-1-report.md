@@ -7,8 +7,7 @@
 | Môn học | Cloud Computing đợt 2 – HK1 2026–2027 |
 | Đề tài | Configuration and Secret Management Following the 12-Factor with Parameter Store (DevOps & IaC) |
 | GVHD | Huỳnh Xuân Phụng |
-| Sinh viên | Đàm Đức Hoàng – 24110215 (thực hiện cá nhân) |
-| Thời gian | 4 tuần – báo cáo này thuộc Tuần 1 |
+| Sinh viên | Đàm Đức Hoàng – 24110215 |
 | Region | us-east-1 (N. Virginia) |
 | GitHub | [Link repository] |
 
@@ -139,15 +138,15 @@ Quy tắc Tags cho mọi tài nguyên tạo từ tuần 2:
 
 | Thành viên | Công việc | Số giờ |
 |---|---|---|
-| Đàm Đức Hoàng (24110215) | Đọc bài học nền tảng AWS Academy (IAM, VPC, S3, bảo mật) | ~[giờ] |
-| Đàm Đức Hoàng (24110215) | Thực hành Learner Lab: kiểm tra LabRole, VPC, S3, CloudTrail, chụp minh chứng | ~[giờ] |
-| Đàm Đức Hoàng (24110215) | Thiết kế kiến trúc, viết báo cáo, dựng repository GitHub | ~[giờ] |
+| Đàm Đức Hoàng (24110215) | Đọc bài học nền tảng AWS Academy (IAM, VPC, S3, bảo mật) | [6 giờ] |
+| Đàm Đức Hoàng (24110215) | Thực hành Learner Lab: kiểm tra LabRole, VPC, S3, CloudTrail, chụp minh chứng | 2[giờ] |
+| Đàm Đức Hoàng (24110215) | Thiết kế kiến trúc, viết báo cáo, dựng repository GitHub | 2[giờ] |
 
 Chi tiết: [worklog/week-1-worklog.md](../worklog/week-1-worklog.md)
 
 ## 9. Minh chứng
 
-GitHub: [Link repository]
+GitHub: [https://github.com/Hoang643/configuration-secret-management]
 
 | Minh chứng | Đường dẫn |
 |---|---|
@@ -165,7 +164,7 @@ GitHub: [Link repository]
 
 ## 10. Sử dụng AI
 
-- **Công cụ:** ChatGPT ([model]) và Claude (Claude Sonnet 5.5).
+- **Công cụ:** ChatGPT ([GPT-6]) và Claude (Claude Sonnet 5.5).
 - **AI hỗ trợ:** đề xuất kế hoạch và cấu trúc báo cáo, cây Parameter Store, cấu trúc repo, soạn nháp nội dung báo cáo, sơ đồ kiến trúc (Mermaid/Graphviz) và bộ khung thư mục.
 - **Sinh viên tự thực hiện:** đưa yêu cầu, chọn cấu trúc báo cáo, thao tác kiểm tra trên AWS Learner Lab (LabRole, VPC, S3, CloudTrail), chụp ảnh minh chứng, đối chiếu và điền kết quả thực tế vào báo cáo.
 - Sinh viên chịu trách nhiệm giải thích toàn bộ nội dung khi vấn đáp.
