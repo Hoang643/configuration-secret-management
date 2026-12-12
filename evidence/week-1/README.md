@@ -2,8 +2,7 @@
 
 Ảnh chụp từ AWS Learner Lab ngày 12/12/2026, Region us-east-1.
 
-| File | Nội dung | Link |
-|---|---|---| 
+
 | learner-lab/learner-lab-dashboard.png | Bảng điều khiển AWS Academy |
 | learner-lab/labrole-summary.png | LabRole: tổng quan, danh sách policy |
 | learner-lab/labrole-tags.png | LabRole: tab Tags | 
