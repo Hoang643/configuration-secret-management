@@ -58,7 +58,7 @@ flowchart LR
 4. Cache hết hạn thì ứng dụng lấy giá trị mới, không cần deploy lại.
 5. CloudTrail ghi lại các thao tác tạo, sửa, xóa tham số.
 
-Sơ đồ dạng ảnh: (docs/architecture/architecture-diagram.png)
+Sơ đồ dạng ảnh: ![](architecture/architecture-diagram.png)
 
 ![Architecture diagram](architecture/architecture-diagram.png)
 
