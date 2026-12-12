@@ -134,17 +134,7 @@ Quy tắc Tags cho mọi tài nguyên tạo từ tuần 2:
 | Quy tắc Tags | Hoàn thành |
 | Tạo GitHub repository | Hoàn thành |
 
-## 8. Worklog
-
-| Thành viên | Công việc | Số giờ |
-|---|---|---|
-| Đàm Đức Hoàng (24110215) | Đọc bài học nền tảng AWS Academy (IAM, VPC, S3, bảo mật) | 6 giờ |
-| Đàm Đức Hoàng (24110215) | Thực hành Learner Lab: kiểm tra LabRole, VPC, S3, CloudTrail, chụp minh chứng | 3 giờ |
-| Đàm Đức Hoàng (24110215) | Thiết kế kiến trúc, viết báo cáo, dựng repository GitHub | 2 giờ |
-
-Chi tiết: [worklog/week-1-worklog.md](../worklog/week-1-worklog.md)
-
-## 9. Minh chứng
+## 8. Minh chứng
 
 GitHub: https://github.com/Hoang643/configuration-secret-management
 
@@ -162,14 +152,14 @@ GitHub: https://github.com/Hoang643/configuration-secret-management
 | Thiết kế Parameter Store | `docs/architecture/parameter-store-design.md` |
 | Worklog | `worklog/week-1-worklog.md` |
 
-## 10. Sử dụng AI
+## 9. Sử dụng AI
 
 - **Công cụ:** ChatGPT (GPT-6) và Claude (Claude Sonnet 5.5).
 - **AI hỗ trợ:** đề xuất kế hoạch và cấu trúc báo cáo, cây Parameter Store, cấu trúc repo, soạn nháp nội dung báo cáo, sơ đồ kiến trúc (Mermaid/Graphviz) và bộ khung thư mục.
 - **Sinh viên tự thực hiện:** đưa yêu cầu, chọn cấu trúc báo cáo, thao tác kiểm tra trên AWS Learner Lab (LabRole, VPC, S3, CloudTrail), chụp ảnh minh chứng, đối chiếu và điền kết quả thực tế vào báo cáo.
 - Sinh viên chịu trách nhiệm giải thích toàn bộ nội dung khi vấn đáp.
 
-## 11. Tài liệu tham khảo
+## 10. Tài liệu tham khảo
 
 - The Twelve-Factor App – Config: https://12factor.net/config
 - AWS Systems Manager Parameter Store: https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-parameter-store.html
